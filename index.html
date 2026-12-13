@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Side by Side</title>
+<meta name="claude:search" content="Side by Side: self-paced music lessons from Side by Side Arts, organized as courses of ordered video lessons, text lessons and quizzes. Anyone can learn without signing in, and each learner’s progress is saved on their own device. An admin mode lets the site’s administrator add courses, videos and quizzes. Playful design for younger students: white background, thick black borders, a friendly music-note mascot and a sage-green and cream palette.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style id="css">
+:root{--y:#f1ebe1;--b:#c0cfb2;--g:#8ba888;--r:#44624a;--sh:5px 5px 0 #000;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);color-scheme:light}
+*{box-sizing:border-box;border-radius:0}
+body{margin:0;background:#fff;color:#000;font:17px/1.55 Nunito,Arial,Helvetica,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+a{color:#000;font-weight:bold}
+header{display:flex;align-items:center;gap:1rem;padding:.8rem 1.2rem;border-bottom:4px solid #000;flex-wrap:wrap}
+.brand{font-size:1.1rem;transform:rotate(-2deg);background:var(--b);border:3px solid #000;box-shadow:3px 3px 0 #000;padding:.1rem .6rem;text-decoration:none}
+#who{margin-left:auto;font-size:.85rem;font-weight:bold}
+main{width:100%;max-width:860px;margin:0 auto;padding:1.6rem 1.2rem 4rem;flex:1}
+h1,h2,.brand,.q legend{font-family:"Bowlby One",Impact,"Arial Black",sans-serif;font-weight:400}h1{font-size:2rem;line-height:1.15;margin:.3rem 0 .7rem}h2{font-size:1.1rem;margin:0 0 .3rem}h3{margin:1.2rem 0 .3rem}
+.hero{display:flex;flex-wrap:wrap;align-items:flex-end;gap:1rem;position:relative;overflow:hidden;background:var(--b);color:#000;border:4px solid #000;box-shadow:8px 8px 0 #000;padding:1.6rem 1.6rem 0;margin:0 8px 1.8rem 0}
+.ht,.mascot{position:relative;z-index:1}.ht{flex:1 1 320px;padding-bottom:1.6rem}.mascot{flex:0 0 190px;margin-right:2%}.mascot svg,.win svg{display:block;width:100%;overflow:visible}
+.cloud{position:absolute;width:110px;top:12px;right:44%;z-index:0}.cloud.c2{top:auto;bottom:90px;right:auto;left:55%;width:80px}
+.hero h1{font-size:clamp(2.4rem,9vw,4.4rem);line-height:.95;text-transform:uppercase;margin:0 0 .9rem;color:var(--r)}.hero p{margin:0;font-weight:900;font-size:.95rem;max-width:30em}.hero a{color:#000;text-decoration:underline}
+.mut{color:#444}.small{font-size:.85rem}
+.btn{font:inherit;font-weight:900;text-transform:uppercase;letter-spacing:.03em;font-size:.88rem;background:var(--g);color:#000;border:3px solid #000;box-shadow:var(--sh);padding:.5rem 1rem;cursor:pointer;display:inline-block;text-decoration:none}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #000}.btn:active{transform:translate(4px,4px);box-shadow:none}
+.btn.ghost{background:#fff}.btn.sm{padding:.2rem .6rem;font-size:.85rem;box-shadow:3px 3px 0 #000}.btn.danger{background:var(--r);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:1.4rem;margin:1.2rem 0}
+.card,.box{display:block;background:#fff;border:3px solid #000;box-shadow:var(--sh);padding:1rem 1.1rem;color:#000;text-decoration:none;font-weight:normal}.box{margin:1.2rem 5px}
+.grid .card:nth-child(3n+1){background:var(--y)}.grid .card:nth-child(3n+2){background:var(--b)}.grid .card:nth-child(3n){background:var(--g)}
+.card:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #000}.card .mut{color:#000}
+.card{position:relative}.card h2{padding-right:1.8rem}.card::after{content:"♪";position:absolute;right:.8rem;top:.35rem;font-size:1.7rem;color:var(--r)}.grid .card:nth-child(3n+2)::after{content:"♫"}.grid .card:nth-child(3n)::after{content:"♩"}
+.grid .card:nth-child(odd){transform:rotate(-.7deg)}.grid .card:nth-child(even){transform:rotate(.7deg)}.grid .card:hover{transform:translate(-2px,-2px) rotate(0)}
+.win{display:flex;align-items:center;gap:1rem}.win svg{flex:0 0 64px;width:64px;height:auto}
+.pb{height:16px;background:#fff;border:3px solid #000;margin:.7rem 0 .4rem}.pb i{display:block;height:100%;background:var(--r)}
+.tag{display:inline-block;align-self:flex-start;font-size:.7rem;font-weight:bold;text-transform:uppercase;letter-spacing:.05em;background:#fff;border:2px solid #000;padding:0 .4rem;color:#000}
+.tl{list-style:none;margin:1.4rem 0 1rem 8px;padding:0;border-left:4px solid #000}
+.tl li{position:relative;padding:.5rem 6px .5rem 1.6rem}
+.tl li::before{content:"";position:absolute;left:-12px;top:1.2rem;width:20px;height:20px;background:#fff;border:3px solid #000}
+.tl li.d::before{background:var(--g)}.tl li.c::before{background:var(--r)}
+.tl a{display:flex;align-items:center;gap:.8rem;background:#fff;border:3px solid #000;box-shadow:4px 4px 0 #000;padding:.6rem .9rem;text-decoration:none}
+.tl a:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #000}.tl li.c a{background:var(--b)}.ck,.up{font-weight:bold;font-size:.85rem}.ck{color:var(--r)}
+.ic{flex:0 0 36px;width:36px;height:36px}.ic svg{display:block;width:100%;height:100%}.tx{display:flex;flex-direction:column;gap:.1rem}
+.crumb{margin:0;font-size:.9rem}.vf{position:relative;padding-top:56.25%;margin:1.2rem 0}.vf iframe{position:absolute;inset:0;width:100%;height:100%}
+video,.vf iframe{border:4px solid #000;box-shadow:var(--sh);background:#000}video{width:100%;margin:1.2rem 0}
+.txt p,.txt li{margin:.6rem 0}
+.q{border:3px solid #000;box-shadow:4px 4px 0 #000;padding:.8rem 1rem;margin:1.2rem 5px;background:#fff}.q legend{background:var(--y);border:3px solid #000;padding:0 .5rem}
+.q label{display:block;padding:.3rem .5rem;cursor:pointer}.q label.ok{background:var(--g);font-weight:bold}.q label.ok::after{content:" ✓"}.q label.bad{background:var(--r);color:#fff;font-weight:bold}.q label.bad::after{content:" ✗"}
+.f{display:block;margin:.8rem 0;font-size:.9rem;font-weight:bold}
+input[type=text],input:not([type]),textarea,select{display:block;width:100%;font:inherit;font-weight:normal;color:#000;background:#fff;border:3px solid #000;padding:.45rem .6rem;margin-top:.25rem}
+input:focus,textarea:focus{outline:3px solid var(--g);background:var(--y)}
+.opt{display:flex!important;align-items:center;gap:.5rem}.opt input[type=radio]{width:auto;margin:0}
+details.ed{background:#fff;border:3px solid #000;box-shadow:4px 4px 0 #000;padding:.6rem 1rem;margin:1rem 5px}summary{cursor:pointer;font-weight:bold}
+.row{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin:1.2rem 0}
+.note{background:var(--y);border:3px solid #000;padding:.5rem .8rem;font-weight:bold;font-size:.9rem}
+footer{border-top:4px solid #000;background:var(--b);padding:1rem 1.2rem;text-align:center;font-weight:bold;font-size:.9rem}
+#toast{position:fixed;left:50%;bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--r);color:#fff;padding:.6rem 1rem;font-weight:bold;font-size:.9rem}
+</style></head>
+<body>
+<div id="root"></div>
+<script id="data" type="application/json">{"courses": [{"id": "sample1", "title": "Welcome to Music", "desc": "A short sample course. Edit or delete it in Admin mode.", "order": 1, "lessons": [{"id": "intro1", "type": "text", "title": "Welcome", "url": "", "assetId": "", "body": "## Let’s make music\n\nEach course is a path of short lessons, one step at a time.\n\n- Watch **video** lessons\n- Read **text** lessons\n- Check what you learned with a **quiz**"}, {"id": "beat2", "type": "text", "title": "Feeling the beat", "url": "", "assetId": "", "body": "## The beat\n\nThe beat is the steady pulse in music, like a heartbeat.\n\n- Clap along to a favorite song\n- Tap on every beat\n- Then try clapping only on beats 2 and 4"}, {"id": "quiz3", "type": "quiz", "title": "Beat check", "url": "", "assetId": "", "body": "", "qs": [{"q": "What is the beat in music?", "o": ["The steady pulse", "The loudest note", "The song title"], "a": 0}, {"q": "Clapping along to a song is a good way to find the beat.", "o": ["True", "False"], "a": 0}]}]}]}</script>
+<script id="js">
+const $=s=>document.querySelector(s),E=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rid=()=>Math.random().toString(36).slice(2,8),nq=()=>({q:"",o:["","","",""],a:0}),setP=(o,p,v)=>{const k=p.split("."),l=k.pop();k.reduce((x,y)=>x[y],o)[l]=v};
+let user,assets,artifact,admin=false,adminOn=false,store=false,courses=null,done={},draft=null,quiz={},armed=false;const KEY="sbs-progress";
+const SHELL=`<header><a class="brand" href="#home">Side by Side</a><span id="who"></span><button class="btn ghost sm" id="admbtn" data-a="adm" hidden></button></header>
+<main id="app"><p class="mut">Loading…</p></main>
+<footer>Created by Side by Side Arts. <a href="https://sidebysidemusic.org" target="_blank" rel="noopener">sidebysidemusic.org</a></footer>
+<div id="toast" hidden></div>`;
+const ADMIN="sidebysidearts@gmail.com",A={},toast=t=>{const x=$("#toast");x.textContent=t;x.hidden=false;setTimeout(()=>x.hidden=true,3500)};
+const bar=f=>`<div class="pb"><i style="width:${Math.round(f*100)}%"></i></div>`;
+const fmt=s=>E(s).split(/\n{2,}/).map(b=>{b=b.trim();if(!b)return"";if(/^## /.test(b))return"<h3>"+b.slice(3)+"</h3>";if(/^- /m.test(b))return"<ul>"+b.split("\n").map(l=>"<li>"+l.replace(/^- /,"")+"</li>").join("")+"</ul>";return"<p>"+b.replace(/\n/g,"<br>")+"</p>"}).join("").replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
+const prog=c=>{const n=c.lessons.length,d=c.lessons.filter(l=>done[l.id]!=null).length;return{n,d,f:n?d/n:0}};
+
+const NOTE=`<svg viewBox="0 0 160 204" aria-hidden="true"><g stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="118" y="20" width="13" height="100" fill="#44624a"/><path d="M131 20C160 30 160 58 142 80C146 60 138 50 131 46z" fill="#44624a"/><path d="M64 150L60 186M98 152L104 186M34 116Q12 104 18 76M128 132Q150 146 144 166" fill="none" stroke-width="7"/><ellipse cx="80" cy="120" rx="52" ry="42" fill="#8ba888"/><circle cx="18" cy="72" r="10" fill="#f1ebe1"/><circle cx="144" cy="168" r="10" fill="#f1ebe1"/><ellipse cx="54" cy="192" rx="16" ry="7" fill="#f1ebe1"/><ellipse cx="112" cy="192" rx="16" ry="7" fill="#f1ebe1"/></g><circle cx="66" cy="112" r="5"/><circle cx="96" cy="112" r="5"/><circle cx="54" cy="127" r="7" fill="#f1ebe1"/><circle cx="108" cy="127" r="7" fill="#f1ebe1"/><path d="M68 128Q81 144 94 128" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round"/></svg>`;
+const CLOUD=`<svg class="cloud" viewBox="0 0 100 50" aria-hidden="true"><g fill="#fff"><circle cx="30" cy="32" r="14"/><circle cx="50" cy="24" r="18"/><circle cx="72" cy="32" r="13"/><rect x="30" y="32" width="42" height="14"/></g></svg>`;
+const ICO={video:`<svg viewBox="0 0 32 32"><rect x="3" y="6" width="26" height="20" fill="#8ba888" stroke="#000" stroke-width="2.5"/><path d="M13 11l9 5-9 5z" fill="#fff" stroke="#000" stroke-width="2" stroke-linejoin="round"/></svg>`,text:`<svg viewBox="0 0 32 32"><path d="M7 3h14l5 5v21H7z" fill="#f1ebe1" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/><path d="M11 14h10M11 19h10M11 24h7" stroke="#000" stroke-width="2.5"/></svg>`,quiz:`<svg viewBox="0 0 32 32"><path d="M16 3l4 9 10 1-7.5 6.5L25 29l-9-5-9 5 2.5-9.5L2 13l10-1z" fill="#c0cfb2" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/></svg>`};
+function vid(l){
+  if(l.assetId)return`<video controls preload="metadata" src="/_blob/${E(l.assetId)}"></video>`;
+  const u=l.url||"";if(!/^https:\/\//.test(u))return'<p class="mut">No video added yet.</p>';
+  const y=u.match(/(?:youtu\.be\/|v=|embed\/)([\w-]{11})/),v=u.match(/vimeo\.com\/(\d+)/);
+  const link=`<p class="small"><a href="${E(u)}" target="_blank" rel="noopener">Video not loading? Open it in a new tab ↗</a></p>`;
+  if(y)return`<div class="vf"><iframe src="https://www.youtube-nocookie.com/embed/${y[1]}" allowfullscreen loading="lazy"></iframe></div>`+link;
+  if(v)return`<div class="vf"><iframe src="https://player.vimeo.com/video/${v[1]}" allowfullscreen loading="lazy"></iframe></div>`+link;
+  if(/\.(mp4|webm|mov)(\?|$)/i.test(u))return`<video controls src="${E(u)}"></video>`+link;
+  return`<p><a href="${E(u)}" target="_blank" rel="noopener">Open video ↗</a></p>`;
+}
+function homeV(){
+  const cs=[...courses].sort((a,b)=>a.order-b.order);
+  return`<section class="hero">${CLOUD}${CLOUD.replace('"cloud"','"cloud c2"')}<div class="ht"><h1>Self-paced music lessons</h1><p class="small">Created by Side by Side Arts. <a href="https://sidebysidemusic.org" target="_blank" rel="noopener">Check out our other initiatives!</a></p></div><div class="mascot">${NOTE}</div></section>`
+  +(adminOn?'<p><a class="btn" href="#new">+ New course</a></p>':"")
+  +(cs.length?'<div class="grid">'+cs.map(c=>{const p=prog(c);return`<a class="card" href="#c-${c.id}"><h2>${E(c.title)}</h2><p class="mut small">${E(c.desc)}</p>${bar(p.f)}<p class="mut small">${p.n} lessons · ${p.d?p.d+" complete":"Not started"}</p></a>`}).join("")+"</div>":`<div class="box win">${NOTE}<span>No courses yet.${admin?" Turn on Admin mode to create the first one.":""}</span></div>`);
+}
+function courseV(c){
+  const p=prog(c),cur=c.lessons.findIndex(l=>done[l.id]==null);
+  return`<p class="crumb"><a href="#home">← All courses</a></p><h1>${E(c.title)}</h1><p class="mut">${E(c.desc)}</p>${bar(p.f)}<p class="mut small">${p.d} of ${p.n} lessons complete</p>`
+  +(adminOn?`<p><a class="btn ghost sm" href="#edit-${c.id}">Edit course</a></p>`:"")
+  +'<ol class="tl">'+c.lessons.map((l,i)=>`<li class="${done[l.id]!=null?"d":i===cur?"c":""}"><a href="#l-${c.id}-${l.id}"><i class="ic">${ICO[l.type]||""}</i><span class="tx"><span class="tag">Step ${i+1} · ${l.type}</span><b>${E(l.title)}</b>${done[l.id]!=null?'<span class="ck">✓ Complete</span>':i===cur?'<span class="up">Up next</span>':""}</span></a></li>`).join("")+"</ol>"+(p.n?"":'<p class="mut">No lessons yet.</p>');
+}
+function quizV(c,l,i){
+  const r=(quiz[l.id]||{}).res,qs=l.qs||[];if(!qs.length)return'<p class="mut">No questions yet.</p>';
+  return qs.map((q,qi)=>`<fieldset class="q"><legend>${qi+1}. ${E(q.q)}</legend>`+q.o.map((o,oi)=>{const ch=r&&r.ans[qi]===oi;return`<label class="${r?(oi===q.a?"ok":ch?"bad":""):""}"><input type="radio" name="q${qi}" value="${oi}" ${ch?"checked":""} ${r?"disabled":""}> ${E(o)}</label>`}).join("")+"</fieldset>").join("")
+  +(r?`<div class="box win">${r.score>=70?NOTE:""}<span><b>You scored ${r.score}%.</b> ${r.score>=70?"Nicely done — this lesson is complete.":"You need 70% to pass. Review and try again."}</span></div><button class="btn ghost" data-a="retry" data-l="${l.id}">Try again</button> `:`<button class="btn" data-a="grade" data-c="${c.id}" data-i="${i}">Check answers</button>`);
+}
+function lessonV(c,i){
+  const l=c.lessons[i],n=c.lessons[i+1],ok=done[l.id]!=null,pass=l.type==="quiz";
+  const body=l.type==="video"?vid(l)+(l.body?`<div class="txt">${fmt(l.body)}</div>`:""):l.type==="text"?`<div class="txt">${fmt(l.body)}</div>`:quizV(c,l,i);
+  const go=`<button class="btn" data-a="next" data-c="${c.id}" data-i="${i}">${n?"Continue to next lesson":"Finish course"}</button>`;
+  return`<p class="crumb"><a href="#c-${c.id}">← ${E(c.title)}</a></p><p class="tag">Step ${i+1} of ${c.lessons.length} · ${l.type}</p><h1>${E(l.title)}</h1>${body}`
+  +`<div class="row">${i?`<a class="btn ghost" href="#l-${c.id}-${c.lessons[i-1].id}">← Previous</a>`:""}${pass?(ok?go:""):`<button class="btn" data-a="next" data-c="${c.id}" data-i="${i}" data-m="1">${ok?(n?"Next lesson":"Finish course"):"Mark complete & continue"}</button>`}</div>`;
+}
+const quizEd=(l,i)=>(l.qs||[]).map((q,qi)=>{const p=`lessons.${i}.qs.${qi}.`;return`<div class="q"><label class="f">Question ${qi+1}<input data-p="${p}q" value="${E(q.q)}"></label>`+q.o.map((o,oi)=>`<label class="opt"><input type="radio" name="r${i}-${qi}" data-p="${p}a" value="${oi}" ${q.a===oi?"checked":""}><input data-p="${p}o.${oi}" value="${E(o)}" placeholder="Answer ${oi+1}"></label>`).join("")+`<button class="btn ghost sm" data-a="rmq" data-i="${i}" data-q="${qi}">Remove question</button></div>`}).join("")+`<button class="btn ghost sm" data-a="addq" data-i="${i}">+ Question</button><p class="mut small">Pick the circle beside the correct answer. Leave unused answers blank.</p>`;
+const lessonEd=(l,i)=>{const p=`lessons.${i}.`;return`<details class="ed" data-i="${i}" ${l._open?"open":""}><summary>${i+1}. ${E(l.title||"Untitled")} <span class="tag">${l.type}</span></summary>
+<label class="f">Title<input data-p="${p}title" value="${E(l.title)}"></label>
+${l.type==="video"?`<label class="f">Video link (YouTube, Vimeo or .mp4)<input data-p="${p}url" value="${E(l.url)}" placeholder="https://"></label>${assets?`<p class="f">Or upload a video file: <input type="file" accept="video/*" data-up="${i}"> ${l.assetId?"✓ File attached":""}</p>`:""}`:""}
+${l.type==="quiz"?quizEd(l,i):`<label class="f">${l.type==="video"?"Notes shown under the video (optional)":"Lesson text"}<textarea rows="7" data-p="${p}body">${E(l.body)}</textarea></label><p class="mut small">Blank line = new paragraph · ## Heading · - Bullet · **bold**</p>`}
+<div class="row"><button class="btn ghost sm" data-a="mv" data-i="${i}" data-d="-1">↑ Up</button><button class="btn ghost sm" data-a="mv" data-i="${i}" data-d="1">↓ Down</button><button class="btn ghost sm danger" data-a="rm" data-i="${i}">Remove lesson</button></div></details>`};
+const editV=()=>`<p class="crumb"><a href="#home">← Courses</a></p><h1>${draft._new?"New course":"Edit course"}</h1>
+<label class="f">Course title<input data-p="title" value="${E(draft.title)}"></label><label class="f">Short description<textarea rows="2" data-p="desc">${E(draft.desc)}</textarea></label>
+<h2>Lessons, in order</h2>${draft.lessons.map(lessonEd).join("")}
+<div class="row"><button class="btn ghost" data-a="addl" data-t="video">+ Video</button><button class="btn ghost" data-a="addl" data-t="text">+ Text lesson</button><button class="btn ghost" data-a="addl" data-t="quiz">+ Quiz</button></div>
+<div class="row"><button class="btn" data-a="save">Save course</button>${draft._new?"":`<button class="btn ghost danger" data-a="del">${armed?"Click again to delete":"Delete course"}</button>`}<span id="msg" class="mut"></span></div>`;
+
+function render(){
+  const app=$("#app"),h=location.hash.slice(1)||"home";
+  $("#admbtn").hidden=!admin;$("#admbtn").textContent="Admin mode: "+(adminOn?"on":"off");
+  if(courses==null){app.innerHTML='<p class="mut">Loading…</p>';return}
+  const[k,cid,lid]=h.split("-"),c=courses.find(x=>x.id===cid);let out;
+  if(h==="new"||k==="edit")out=admin&&draft?editV():'<p class="mut">That course isn’t available.</p>';
+  else if(k==="c"&&c)out=courseV(c);
+  else if(k==="l"&&c&&c.lessons.some(l=>l.id===lid))out=lessonV(c,c.lessons.findIndex(l=>l.id===lid));
+  else out=homeV();
+  app.innerHTML=(!store?'<p class="note">Progress can’t be saved in this browser (private browsing?), but every lesson still works.</p>':"")+out;
+}
+function route(){
+  const h=location.hash.slice(1);armed=false;
+  if(h==="new")draft={_new:1,id:rid(),title:"",desc:"",order:Date.now(),lessons:[]};
+  else if(h.startsWith("edit-")){const c=courses&&courses.find(x=>x.id===h.slice(5));draft=c?JSON.parse(JSON.stringify(c)):null}else draft=null;
+  render();scrollTo(0,0);
+}
+const soft=()=>{if(!draft)render()};
+function mark(id,s){if((done[id]??-1)>=s)return;done={...done,[id]:s};try{localStorage.setItem(KEY,JSON.stringify({done}))}catch{toast("Couldn’t save progress in this browser.")}}
+
+const HEADSEL='meta[charset],meta[name],title,link[rel=preconnect],link[rel=stylesheet]';
+function buildDoc(cs){const head=[...document.head.querySelectorAll(HEADSEL)].map(e=>e.outerHTML).join("");
+  return"<!DOCTYPE html>\n<html lang=\"en\"><head>"+head+"<style id=\"css\">"+$("#css").textContent+"</style></head><body>\n<div id=\"root\"></div>\n<script id=\"data\" type=\"application/json\">"+JSON.stringify({courses:cs}).replace(/</g,"\\u003c")+"<\/script>\n<script id=\"js\">"+$("#js").textContent+"<\/script></body></html>"}
+async function commit(next){try{await artifact.publish(buildDoc(next));courses=next;return true}catch(e){toast(e&&e.code==="conflict"?"Someone else just published, so this change was dropped.":"Couldn’t publish: "+((e&&(e.message||e.code))||"error"));return false}}
+A.adm=()=>{adminOn=!adminOn;render()};
+A.next=d=>{const c=courses.find(x=>x.id===d.c),i=+d.i,n=c.lessons[i+1];if(d.m)mark(c.lessons[i].id,100);location.hash=n?`l-${c.id}-${n.id}`:`c-${c.id}`};
+A.grade=d=>{const c=courses.find(x=>x.id===d.c),l=c.lessons[+d.i],ans=l.qs.map((q,qi)=>{const r=document.querySelector(`input[name=q${qi}]:checked`);return r?+r.value:-1});
+  const score=Math.round(100*ans.filter((a,qi)=>a===l.qs[qi].a).length/l.qs.length);quiz[l.id]={res:{score,ans}};if(score>=70)mark(l.id,score);render()};
+A.retry=d=>{delete quiz[d.l];render()};
+A.addl=d=>{draft.lessons.push({id:rid(),type:d.t,title:"",url:"",body:"",qs:d.t==="quiz"?[nq()]:[],_open:true});render()};
+A.rm=d=>{draft.lessons.splice(+d.i,1);render()};
+A.mv=d=>{const i=+d.i,j=i+ +d.d,L=draft.lessons;if(j<0||j>=L.length)return;[L[i],L[j]]=[L[j],L[i]];render()};
+A.addq=d=>{draft.lessons[+d.i].qs.push(nq());render()};
+A.rmq=d=>{draft.lessons[+d.i].qs.splice(+d.q,1);render()};
+A.save=async()=>{
+  const d=draft,m=t=>$("#msg").textContent=t;if(!d.title.trim())return m("Please add a course title.");
+  const lessons=d.lessons.map(l=>{const o={id:l.id,type:l.type,title:(l.title||"").trim()||"Untitled lesson",url:l.url||"",assetId:l.assetId||"",body:l.body||""};
+    if(l.type==="quiz")o.qs=l.qs.filter(q=>q.q.trim()).map(q=>{const op=q.o.map((t,i)=>({t:t.trim(),i})).filter(x=>x.t);return{q:q.q.trim(),o:op.map(x=>x.t),a:Math.max(0,op.findIndex(x=>x.i===q.a))}}).filter(q=>q.o.length>1);
+    return o});
+  m("Saving…");const obj={id:d.id,title:d.title.trim(),desc:(d.desc||"").trim(),order:d.order,lessons},back=location.hash;
+  history.replaceState(null,"","#c-"+d.id);
+  if(await commit([...courses.filter(c=>c.id!==d.id),obj]))route();else{history.replaceState(null,"",back);m("Couldn’t save, please try again.")}
+};
+A.del=async()=>{if(!armed){armed=true;render();return}const back=location.hash;history.replaceState(null,"","#home");if(await commit(courses.filter(c=>c.id!==draft.id)))route();else{history.replaceState(null,"",back);toast("Couldn’t delete.")}};
+
+document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(b&&A[b.dataset.a])A[b.dataset.a](b.dataset)});
+const onIn=e=>{const t=e.target,p=t.dataset.p;if(p&&draft)setP(draft,p,t.type==="radio"?+t.value:t.value)};
+document.addEventListener("input",onIn);document.addEventListener("change",async e=>{onIn(e);const t=e.target;
+  if(t.dataset.up!==undefined&&t.files[0]&&assets){toast("Uploading video…");try{const r=await assets.upload(t.files[0]);draft.lessons[+t.dataset.up].assetId=r.id;draft.lessons[+t.dataset.up]._open=true;render();toast("Video uploaded.")}catch(x){toast("Upload failed: "+(x.message||x.code||"error"))}}});
+document.addEventListener("toggle",e=>{const t=e.target;if(t.matches&&t.matches("details.ed")&&draft&&draft.lessons[+t.dataset.i])draft.lessons[+t.dataset.i]._open=t.open},true);
+addEventListener("hashchange",route);
+
+(async()=>{
+  $("#root").innerHTML=SHELL;
+  try{localStorage.setItem(KEY+"-t","1");localStorage.removeItem(KEY+"-t");store=true;done=JSON.parse(localStorage.getItem(KEY)||"{}").done||{}}catch{}
+  try{courses=(JSON.parse($("#data").textContent).courses||[]).map(c=>({...c,lessons:c.lessons||[]}))}catch{courses=[]}
+  route();
+  try{user=await claude.use("user")}catch{}
+  try{artifact=await claude.use("artifact")}catch{}
+  try{assets=await claude.use("assets")}catch{}
+  if(user&&artifact){try{const me=await user.me();admin=!!(await user.canEdit())&&String(me.email||"").trim().toLowerCase()===ADMIN}catch{}}
+  $("#who").textContent=(admin?"Admin · ":"")+"Progress saves on this device";render();
+})();
+</script></body></html>
